@@ -1,6 +1,6 @@
 # SESAM
 
-[![SESAM status](https://img.shields.io/website?url=https%3A%2F%2Fsesam.co4e.com&label=SESAM&up_message=online&down_message=offline)](https://sesam.co4e.com)
+[![SESAM status](https://img.shields.io/endpoint?url=https%3A%2F%2Fhealthchecks.io%2Fb%2F2%2Fa629552e-d5b4-4575-a334-35b4b922fa4d.shields&label=SESAM)](https://sesam.co4e.com)
 
 [SESAM](https://sesam.co4e.com) is a collaborative platform for digital twins and mobility simulations in the cloud,
 built on [Eclipse SUMO](https://eclipse.dev/sumo/) by [co4e GmbH](https://co4e.com) in Berlin. Build a scenario from
@@ -35,9 +35,9 @@ The documentation is also available in [German](https://sesam.co4e.com/docs/de/)
 
 ## Status
 
-The badge at the top shows whether [sesam.co4e.com](https://sesam.co4e.com) answers; it is checked when this page is
-opened and may be a few minutes old. Releases and planned maintenance are announced in
-[Discussions → Announcements](https://github.com/co4e-gmbh/sesam/discussions/categories/announcements).
+The badge at the top comes from our monitoring, which calls [sesam.co4e.com](https://sesam.co4e.com) from outside
+every 30 seconds. It turns to down when SESAM has not answered for about 5 to 10 minutes. Releases and planned
+maintenance are announced in [Discussions → Announcements](https://github.com/co4e-gmbh/sesam/discussions/categories/announcements).
 
 ## Community
 
