@@ -35,8 +35,8 @@ The documentation is also available in [German](https://sesam.co4e.com/docs/de/)
 
 ## Status
 
-The badge at the top shows whether [sesam.co4e.com](https://sesam.co4e.com) answers right now; shields.io checks it
-every few minutes. Releases and planned maintenance are announced in
+The badge at the top shows whether [sesam.co4e.com](https://sesam.co4e.com) answers; it is checked when this page is
+opened and may be a few minutes old. Releases and planned maintenance are announced in
 [Discussions → Announcements](https://github.com/co4e-gmbh/sesam/discussions/categories/announcements).
 
 ## Community
