@@ -36,8 +36,7 @@ The documentation is also available in [German](https://sesam.co4e.com/docs/de/)
 ## Status
 
 The badge at the top comes from our monitoring, which calls [sesam.co4e.com](https://sesam.co4e.com) from outside
-every 30 seconds. It turns to down when SESAM has not answered for about 5 to 10 minutes. Releases and planned
-maintenance are announced in [Discussions → Announcements](https://github.com/co4e-gmbh/sesam/discussions/categories/announcements).
+every 30 seconds. 
 
 ## Community
 
