@@ -1,0 +1,65 @@
+name: Bug report
+description: Something in SESAM, its REST API or its MCP server does not work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report a bug. Please check the [open issues](https://github.com/co4e-gmbh/sesam/issues) first; maybe someone has already reported it.
+
+        This issue is public: never post passwords, API tokens or data you are not allowed to share. Security vulnerabilities go to us privately, see [SECURITY.md](https://github.com/co4e-gmbh/sesam/blob/main/SECURITY.md).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - Workspace
+        - Builder
+        - Editor
+        - Simulator
+        - Analyzer
+        - Dashboard
+        - Account or plan
+        - REST API
+        - MCP server
+        - Documentation
+        - Somewhere else
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include the error message if there was one.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What did you do before it happened? For the REST API, the request (without your token) and the answer.
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. See …
+  - type: input
+    id: scenario
+    attributes:
+      label: Scenario or simulation
+      description: The link or the ID, if the bug happens with a specific one. Only the SESAM team can open it.
+  - type: input
+    id: environment
+    attributes:
+      label: Browser or client
+      description: For example Firefox 150 on Windows, Safari on an iPhone, Python requests, or the AI assistant you connected over MCP.
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or logs
+      description: Drag images or files here.

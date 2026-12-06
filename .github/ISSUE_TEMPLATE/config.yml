@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question
+    url: https://github.com/co4e-gmbh/sesam/discussions/categories/q-a
+    about: Ask how to do something in SESAM, its REST API or its MCP server.
+  - name: Idea or feature request
+    url: https://github.com/co4e-gmbh/sesam/discussions/categories/ideas
+    about: Suggest a feature or an improvement and discuss it with others.
+  - name: Security vulnerability
+    url: https://github.com/co4e-gmbh/sesam/blob/main/SECURITY.md
+    about: Report it privately, never in a public issue.
+  - name: Account, plan or project
+    url: https://sesam.co4e.com/feedback
+    about: Questions about your account, your plan or billing go to the feedback form in SESAM.
